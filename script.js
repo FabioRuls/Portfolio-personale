@@ -73,6 +73,8 @@ Sono stati affrontati temi fondamentali come:
         extraImg1: 'sicurezza2.png',
         extraImg2: 'sicurezza3.png' 
     },
+    
+
 
     // --- QUARTA SUPERIORE ---
     {
@@ -84,14 +86,19 @@ Sono stati affrontati temi fondamentali come:
 Durante l’incontro sono state sviluppate competenze come:
 ✔ Scrittura di un curriculum in modo che sia efficace
 ✔ Capacità di presentarsi in modo chiaro e professionale
-✔ Comprensione delle richieste del mondo del lavoro`,
-        img: 'https://via.placeholder.com/600x400?text=Orientamento+Lavoro',
+✔ Comprensione delle richieste del mondo del lavoro
+
+Sono stati affrontati temi fondamentali come:
+✔ Struttura del curriculum
+✔ Esperienze e competenze da valorizzare
+✔ Importanza della comunicazione personale`,
+        img: 'confindustrua.jpg',
         extraImg1: '',
         extraImg2: ''
     },
     {
         year: 'quarta',
-        title: 'Tecnopolo Reggio Emilia',
+        title: 'CNA',
         shortDesc: 'Dinamiche aziendali e contratti.',
         fullDesc: `È un’attività formativa svolta presso il Tecnopolo di Reggio Emilia, incentrata sulla conoscenza delle dinamiche aziendali e dei principali contratti di lavoro.
 
@@ -102,7 +109,7 @@ Durante l’incontro sono state sviluppate competenze come:
 Sono stati affrontati temi fondamentali come:
 ✔ Tipologie di contratti di lavoro
 ✔ Diritti e doveri dei lavoratori dipendenti`,
-        img: 'https://via.placeholder.com/600x400?text=Tecnopolo',
+        img: 'tecnopolo.jpg',
         extraImg1: '',
         extraImg2: ''
     },
@@ -120,7 +127,7 @@ Sono stati affrontati temi come:
 ✔ Ambiti di lavoro nel settore IT moderno
 ✔ Importanza delle competenze tecniche e trasversali
 ✔ Collegamento tra lo studio teorico e la pratica aziendale`,
-        img: 'https://via.placeholder.com/600x400?text=Polarity+IT',
+        img: 'polarity.jpg',
         extraImg1: '',
         extraImg2: ''
     },
@@ -140,11 +147,12 @@ Sono stati affrontati temi come:
 ✔ Ciclo di sviluppo del software
 ✔ Lavoro di gruppo e organizzazione del tempo
 ✔ Tecnologie e linguaggi richiesti nel settore IT`,
-        img: 'https://via.placeholder.com/600x400?text=Project+Work',
+        img: 'presentazione.jpg',
         extraImg1: '',
         extraImg2: ''
     }
 ];
+
 
 const grid = document.getElementById('activities-grid');
 
@@ -154,18 +162,6 @@ function filterYear(year, btn) {
     btn.classList.add('active');
     
     grid.innerHTML = '';
-
-    if (year === 'quinta') {
-        // Mostra il messaggio Work in Progress per la quinta
-        grid.innerHTML = `
-            <div class="wip-container">
-                <h2>Work in Progress</h2>
-
-            </div>
-        `;
-        return;
-    }
-
     const filtered = activities.filter(a => a.year === year);
     
     filtered.forEach(act => {
