@@ -77,6 +77,28 @@ header p {
     padding: 0 10% 80px;
 }
 
+/* Stile per il Work in Progress */
+.wip-container {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.wip-container h2 {
+    font-size: 2.5rem;
+    color: var(--text-dim);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.wip-container img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(142, 45, 226, 0.2);
+}
+
 .card {
     background: var(--card);
     border-radius: 15px;
@@ -137,7 +159,6 @@ header p {
 
 .bio-header { text-align: center; margin-bottom: 25px; }
 
-/* MODIFICATO: Aumentata dimensione cerchio foto profilo a 200px */
 .profile-img {
     width: 200px;
     height: 200px;

@@ -84,19 +84,14 @@ Sono stati affrontati temi fondamentali come:
 Durante l’incontro sono state sviluppate competenze come:
 ✔ Scrittura di un curriculum in modo che sia efficace
 ✔ Capacità di presentarsi in modo chiaro e professionale
-✔ Comprensione delle richieste del mondo del lavoro
-
-Sono stati affrontati temi fondamentali come:
-✔ Struttura del curriculum
-✔ Esperienze e competenze da valorizzare
-✔ Importanza della comunicazione personale`,
-        img: 'confindustrua.jpg',
+✔ Comprensione delle richieste del mondo del lavoro`,
+        img: 'https://via.placeholder.com/600x400?text=Orientamento+Lavoro',
         extraImg1: '',
         extraImg2: ''
     },
     {
         year: 'quarta',
-        title: 'CNA',
+        title: 'Tecnopolo Reggio Emilia',
         shortDesc: 'Dinamiche aziendali e contratti.',
         fullDesc: `È un’attività formativa svolta presso il Tecnopolo di Reggio Emilia, incentrata sulla conoscenza delle dinamiche aziendali e dei principali contratti di lavoro.
 
@@ -107,7 +102,7 @@ Durante l’incontro sono state sviluppate competenze come:
 Sono stati affrontati temi fondamentali come:
 ✔ Tipologie di contratti di lavoro
 ✔ Diritti e doveri dei lavoratori dipendenti`,
-        img: 'tecnopolo.jpg',
+        img: 'https://via.placeholder.com/600x400?text=Tecnopolo',
         extraImg1: '',
         extraImg2: ''
     },
@@ -125,7 +120,7 @@ Sono stati affrontati temi come:
 ✔ Ambiti di lavoro nel settore IT moderno
 ✔ Importanza delle competenze tecniche e trasversali
 ✔ Collegamento tra lo studio teorico e la pratica aziendale`,
-        img: 'polarity.jpg',
+        img: 'https://via.placeholder.com/600x400?text=Polarity+IT',
         extraImg1: '',
         extraImg2: ''
     },
@@ -145,26 +140,11 @@ Sono stati affrontati temi come:
 ✔ Ciclo di sviluppo del software
 ✔ Lavoro di gruppo e organizzazione del tempo
 ✔ Tecnologie e linguaggi richiesti nel settore IT`,
-        img: 'presentazione.jpg',
+        img: 'https://via.placeholder.com/600x400?text=Project+Work',
         extraImg1: '',
         extraImg2: ''
     }
 ];
-
-// Genera vuoti per Quinta
-['quinta'].forEach(y => {
-    for(let i=1; i<=7; i++) {
-        activities.push({
-            year: y,
-            title: `Attività ${i} - ${y.toUpperCase()}`,
-            shortDesc: `Spazio per attività di ${y} superiore.`,
-            fullDesc: `Qui inserirai la descrizione per l'attività ${i} dell'anno ${y}.`,
-            img: 'https://via.placeholder.com/600x400',
-            extraImg1: '',
-            extraImg2: ''
-        });
-    }
-});
 
 const grid = document.getElementById('activities-grid');
 
@@ -174,6 +154,18 @@ function filterYear(year, btn) {
     btn.classList.add('active');
     
     grid.innerHTML = '';
+
+    if (year === 'quinta') {
+        // Mostra il messaggio Work in Progress per la quinta
+        grid.innerHTML = `
+            <div class="wip-container">
+                <h2>Work in Progress</h2>
+                <img src="https://via.placeholder.com/600x400?text=Lavori+In+Corso" alt="Lavori in corso">
+            </div>
+        `;
+        return;
+    }
+
     const filtered = activities.filter(a => a.year === year);
     
     filtered.forEach(act => {
