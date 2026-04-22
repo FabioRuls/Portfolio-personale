@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Riccardo Delbue</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Riccardo Delbue</h1>
+            <p>Studente Informatico</p>
+        </div>
+        <button id="bio-trigger" onclick="openBio()">Chi Sono</button>
+    </header>
+
+    <main>
+        <section class="year-selector">
+            <button class="year-btn active" onclick="filterYear('terza', this)">3° Anno</button>
+            <button class="year-btn" onclick="filterYear('quarta', this)">4° Anno</button>
+            <button class="year-btn" onclick="filterYear('quinta', this)">5° Anno</button>
+        </section>
+
+        <div id="activities-grid" class="grid">
+            </div>
+    </main>
+
+    <div id="activity-modal" class="modal" onclick="closeOutside(event)">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('activity-modal')">&times;</span>
+            <img id="modal-img" src="" alt="Copertina">
+            <h2 id="modal-title"></h2>
+            <div id="modal-desc" style="white-space: pre-line; margin-bottom: 20px;"></div>
+            <div class="modal-gallery" id="modal-gallery"></div>
+        </div>
+    </div>
+
+    <div id="bio-modal" class="modal" onclick="closeOutside(event)">
+        <div class="modal-content bio-card">
+            <span class="close" onclick="closeModal('bio-modal')">&times;</span>
+            
+            <div class="bio-header">
+                <img src="IMG_4230.JPEG" alt="Riccardo Delbue" class="profile-img">
+                <h2>Riccardo Delbue</h2>
+                <p class="school-class">Classe: 4° Informatica</p>
+            </div>
+
+            <div class="bio-text">
+                <p> <strong>Residenza:</strong> Abito a Novellara</p>
+                <p> <strong>Età:</strong> Ho 19 anni</p>
+                <p> <strong>Scuola:</strong> Blaise Pascal classe 4 (Informatico)</p>
+                <p> <strong>Hobby:</strong> I miei hobby principali sono l'informatica e i motori </p>
+                <hr>
+                <p>All'interno del mio portfolio sono raccolte le principali attività svolte durante l'anno scolastico di terza e di quarta superiore.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
