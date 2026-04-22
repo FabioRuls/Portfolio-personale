@@ -160,7 +160,7 @@ function filterYear(year, btn) {
         grid.innerHTML = `
             <div class="wip-container">
                 <h2>Work in Progress</h2>
-                <img src="https://via.placeholder.com/600x400?text=Lavori+In+Corso" alt="Lavori in corso">
+
             </div>
         `;
         return;
